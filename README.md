@@ -156,9 +156,7 @@ The application should handle the following scenarios:
 2. `assignedTo` cannot be empty or `null`.
 3. Status must be one of `PENDING`, `IN_PROGRESS`, or `COMPLETED`.
 4. Priority must be one of `LOW`, `MEDIUM`, or `HIGH`.
-5. Updating a task that does not exist should return `404 Not Found`.
-6. Invalid or missing input should return `400 Bad Request`.
-7. Updating a task's status must not modify its other fields.
+
 
 **Example error response for an unknown task ID:**
 
